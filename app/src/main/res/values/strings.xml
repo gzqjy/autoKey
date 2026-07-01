@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AutoKey</string>
+    <string name="accessibility_label">AutoKey 自动点击服务</string>
+    <string name="accessibility_description">允许 AutoKey 通过悬浮窗触发点击、滑动和长按手势。</string>
+</resources>
